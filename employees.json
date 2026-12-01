@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Priyanka",
+        "department": "Engineering",
+        "salary": 75000
+    },
+    {
+        "name": "Bob",
+        "department": "Marketing",
+        "salary": 52000
+    },
+    {
+        "name": "Charlie",
+        "department": "Engineering",
+        "salary": 82000
+    },
+    {
+        "name": "Diana",
+        "department": "HR",
+        "salary": 48000
+    },
+    {
+        "name": "Eve",
+        "department": "Marketing",
+        "salary": 58000
+    }
+]
